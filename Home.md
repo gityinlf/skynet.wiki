@@ -1,1 +1,1 @@
-https://github.com/cloudwu/skynet/wiki/Bootstrap
+https://github.com/cloudwu/skynet/wiki
